@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Next.js (nutrefit-pro)
+nutrefit-pro/.next/
+nutrefit-pro/out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
+.env.local
+*.log
