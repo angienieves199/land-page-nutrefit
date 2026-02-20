@@ -17,6 +17,20 @@ docker compose up --build
 
 Abre **http://localhost:8080** en el navegador. Para detener: `docker compose down`.
 
+### Conectar con GitHub
+
+El proyecto ya tiene Git inicializado y un primer commit. Para subirlo a tu cuenta:
+
+1. En **github.com** → **New repository**. Nombre sugerido: `land-page-nutrefit`. No marques "Add README".
+2. En la terminal, dentro de la carpeta del proyecto:
+
+```bash
+git remote add origin https://github.com/TU_USUARIO/land-page-nutrefit.git
+git push -u origin main
+```
+
+Reemplazá `TU_USUARIO` por tu usuario de GitHub. Si el repo tiene otro nombre, usá esa URL.
+
 ## ✏️ Ediciones rápidas para principiantes
 
 ### Cambiar número de WhatsApp
